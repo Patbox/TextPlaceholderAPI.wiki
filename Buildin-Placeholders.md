@@ -3,6 +3,8 @@
 ## Server:
 - `%server:tps%` - server's tps
 - `%server:tps_colored%` - colored server's tps
+- `%server:mspt%` - server's mspt
+- `%server:mspt_colored%` - colored server's mspt
 - `%server:time%`/`%server:time/[formatting]%` - server's time
 - `%server:version%` - server's version
 - `%server:name%` - server's name
@@ -13,8 +15,11 @@
 
 ## Player:
 - `%player:name%` - player's name
+- `%player:name_unformatted%` - player's name (without formatting)
 - `%player:displayname%` - player's displayname (used on chat)
+- `%player:displayname%` - player's displayname (without formatting)
 - `%player:ping%` - player's ping
+- `%player:ping_colored%` - colored player's ping
 - `%player:playtime%`/`%player:playtime/[formatting]%` - player's playtime
 - `%player:statistic/[statistic]%` - value of player's statistic
 
