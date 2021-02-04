@@ -1,1 +1,29 @@
-## Server
+
+
+## Server:
+- `%server:tps%` - server's tps
+- `%server:tps_colored%` - colored server's tps
+- `%server:time%`/`%server:time/[formatting]%` - server's time
+- `%server:version%` - server's version
+- `%server:name%` - server's name
+- `%server:used_ram%`/`%server:used_ram/gb%` - amount of ram used by server
+- `%server:max_ram%`/`%server:max_ram/gb%` - maximal amount of ram, that can be used by server
+- `%server:online%` - number of online players
+- `%server:max_players%` - maximal player count
+
+## Player:
+- `%player:name%` - player's name
+- `%player:displayname%` - player's displayname (used on chat)
+- `%player:ping%` - player's ping
+- `%player:playtime%`/`%player:playtime/[formatting]%` - player's playtime
+- `%player:statistic/[statistic]%` - value of player's statistic
+
+
+Vanilla statistics:
+```
+leave_game, play_one_minute, time_since_death, time_since_rest, sneak_time, walk_one_cm, crouch_one_cm, sprint_one_cm, walk_on_water_one_cm, fall_one_cm, climb_one_cm, fly_one_cm, walk_under_water_one_cm, minecart_one_cm, boat_one_cm, pig_one_cm, horse_one_cm, aviate_one_cm, swim_one_cm, strider_one_cm, jump, drop, damage_dealt, damage_dealt_absorbed, damage_dealt_resisted, damage_taken, damage_blocked_by_shield, damage_absorbed, damage_resisted, deaths, mob_kills, animals_bred, player_kills, fish_caught, talked_to_villager, traded_with_villager, eat_cake_slice, fill_cauldron, use_cauldron, clean_armor, clean_banner, clean_shulker_box, interact_with_brewingstand, interact_with_beacon, inspect_dropper, inspect_hopper, inspect_dispenser, play_noteblock, tune_noteblock, pot_flower, trigger_trapped_chest, open_enderchest, enchant_item, play_record, interact_with_furnace, interact_with_crafting_table, open_chest, sleep_in_bed, open_shulker_box, open_barrel, interact_with_blast_furnace, interact_with_smoker, interact_with_lectern, interact_with_campfire, interact_with_cartography_table, interact_with_loom, interact_with_stonecutter, bell_ring, raid_trigger, raid_win, interact_with_anvil, interact_with_grindstone, target_hit, interact_with_smithing_table
+```
+
+
+
+
