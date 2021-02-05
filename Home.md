@@ -1,5 +1,5 @@
 Welcome to the FabricPlaceholderAPI wiki!
-- [BuildIn Placeholders](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Buildin-Placeholders)
+- [BuiltIn Placeholders](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Builtin-Placeholders)
 
 Placeholders from other mods:
 
