@@ -22,6 +22,6 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 - `%vanish:invisible_player_count%` - Number of player's using vanish
 
 ## [MiniMessage](https://docs.adventure.kyori.net/minimessage.html)
-- %minimessage:parse/[text]% - Returns parsed minimessage
-- %minimessage:parse_placeholders/[text]% - Returns parsed minimessage with placeholders (use alternative formatting - `{id:type}`/`{id:type/data}`)
-- %minimessage:placeholder/[placeholder]% - Parses placeholder with minimessage (works with luckperms, example `%minimessage:placeholder/luckperms:prefix%`) 
+- `%minimessage:parse/[text]%` - Returns parsed minimessage
+- `%minimessage:parse_placeholders/[text]%` - Returns parsed minimessage with placeholders (use alternative formatting - `{id:type}`/`{id:type/data}`)
+- `%minimessage:placeholder/[placeholder]%` - Parses placeholder with minimessage (works with luckperms, example `%minimessage:placeholder/luckperms:prefix%`) 
