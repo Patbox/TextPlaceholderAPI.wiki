@@ -2,6 +2,13 @@ Box Of Placeholders is a mod that adds placeholder for other mods.
 You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 
 # List of placeholders:
+## General:
+- `%bof:ram_max%` / `%bof:ram_max/gb%` - Shows maximal amount of ram
+- `%bof:ram_used%` / `%bof:ram_used/gb%` - Shows amount of used ram
+- `%bof:ram_free%` / `%bof:ram_free/gb%` - Shows amount of free ram
+- `%bof:ram_used_percent%` - Shows amount of used ram (as percent)
+- `%bof:ram_free_percent%` - Shows amount of free ram (as percent)
+
 ## [Luckperms](https://luckperms.net/):
 - `%luckperms:prefix%` / `%luckperms:prefix/[number]%` - One or more prefixes of player (unparsed!)
 - `%luckperms:suffix%` / `%luckperms:suffix/[number]%` - One or more suffixes of player (unparsed!)
