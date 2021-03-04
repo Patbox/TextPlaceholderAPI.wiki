@@ -8,6 +8,8 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 - `%bof:ram_free%` / `%bof:ram_free/gb%` - Shows amount of free ram
 - `%bof:ram_used_percent%` - Shows amount of used ram (as percent)
 - `%bof:ram_free_percent%` - Shows amount of free ram (as percent)
+- `%bof:animation/[id]%` - Shows animation based on id
+
 
 ## [Luckperms](https://luckperms.net/):
 - `%luckperms:prefix%` / `%luckperms:prefix/[number]%` - One or more prefixes of player (unparsed!)
