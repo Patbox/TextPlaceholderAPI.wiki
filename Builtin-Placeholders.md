@@ -17,7 +17,7 @@
 - `%player:name%` - player's name
 - `%player:name_unformatted%` - player's name (without formatting)
 - `%player:displayname%` - player's displayname (used on chat)
-- `%player:displayname%` - player's displayname (without formatting)
+- `%player:displayname_unformatted%` - player's displayname (without formatting)
 - `%player:ping%` - player's ping
 - `%player:ping_colored%` - colored player's ping
 - `%player:playtime%`/`%player:playtime/[formatting]%` - player's playtime
