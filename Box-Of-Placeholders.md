@@ -20,7 +20,7 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 - `%luckperms:group_expiry_time/[group]%` - Time after which player's group is removed
 - `%luckperms:permission_expiry_time/[permission]%` - Time after which player's permission is removed
 
-## [Plasmid](https://github.com/NucleoidMC/plasmid):
+## [Plasmid](https://github.com/NucleoidMC/plasmid) - Not available on 1.17:
 - `%plasmid:active_game%` - Name of player's active game
 - `%plasmid:player_count%` - Number of players (including spectators) in player's active game
 - `%plasmid:gamechannel_player_count/[id]%` - Number of players in selected gamechannel
@@ -29,8 +29,3 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 ## [Vanish](https://www.curseforge.com/minecraft/mc-mods/vanish)
 - `%vanish:safe_online%` - Returns (safe) number of player's online
 - `%vanish:invisible_player_count%` - Number of player's using vanish
-
-## [MiniMessage](https://docs.adventure.kyori.net/minimessage.html)
-- `%minimessage:parse/[text]%` - Returns parsed minimessage
-- `%minimessage:parse_placeholders/[text]%` - Returns parsed minimessage with placeholders (use alternative formatting - `{id:type}`/`{id:type/data}`)
-- `%minimessage:placeholder/[placeholder]%` - Parses placeholder with minimessage (works with luckperms, example `%minimessage:placeholder/luckperms:prefix%`) 
