@@ -9,6 +9,8 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 - `%bof:ram_used_percent%` - Shows amount of used ram (as percent)
 - `%bof:ram_free_percent%` - Shows amount of free ram (as percent)
 - `%bof:animation/[id]%` - Shows animation based on id
+- `%bof:mob_count%`/`%bof:mob_count/[group]%` - Shows amount of spawned mobs
+- `%bof:mob_cap%`/`%bof:mob_cap/[group]%` - Shows maximum amount of mobs that can spawn is player's world
 
 
 ## [Luckperms](https://luckperms.net/):
@@ -25,6 +27,11 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 - `%plasmid:player_count%` - Number of players (including spectators) in player's active game
 - `%plasmid:gamechannel_player_count/[id]%` - Number of players in selected gamechannel
 - `%plasmid:gamechannel_name/[id]%` - Name of gamechannel
+
+## [Get Off My Lawn](https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn)
+- `%goml:claim_owners%`/`%goml:claim_owners/[No owners text]%` - Returns list of claim owners
+- `%goml:claim_trusted%`/`%goml:claim_trusted/[No trusted text]%` - Returns list of trusted players
+- `%goml:claim_info%`/`%goml:claim_info/[no claim text]/[player can build]/[player can't build]%` - Returns list of trusted players (variables: `${owners}`, `${trusted}`, `${anchor}`)
 
 ## [Vanish](https://www.curseforge.com/minecraft/mc-mods/vanish)
 - `%vanish:safe_online%` - Returns (safe) number of player's online
