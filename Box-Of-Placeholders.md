@@ -3,14 +3,14 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 
 # List of placeholders:
 ## General:
-- `%bof:ram_max%` / `%bof:ram_max/gb%` - Shows maximal amount of ram
-- `%bof:ram_used%` / `%bof:ram_used/gb%` - Shows amount of used ram
-- `%bof:ram_free%` / `%bof:ram_free/gb%` - Shows amount of free ram
-- `%bof:ram_used_percent%` - Shows amount of used ram (as percent)
-- `%bof:ram_free_percent%` - Shows amount of free ram (as percent)
-- `%bof:animation/[id]%` - Shows animation based on id
-- `%bof:mob_count%`/`%bof:mob_count/[group]%` - Shows amount of spawned mobs
-- `%bof:mob_cap%`/`%bof:mob_cap/[group]%` - Shows maximum amount of mobs that can spawn is player's world
+- `%bop:ram_max%` / `%bop:ram_max/gb%` - Shows maximal amount of ram
+- `%bop:ram_used%` / `%bop:ram_used/gb%` - Shows amount of used ram
+- `%bop:ram_free%` / `%bop:ram_free/gb%` - Shows amount of free ram
+- `%bop:ram_used_percent%` - Shows amount of used ram (as percent)
+- `%bop:ram_free_percent%` - Shows amount of free ram (as percent)
+- `%bop:animation/[id]%` - Shows animation based on id
+- `%bop:mob_count%`/`%bop:mob_count/[group]%` - Shows amount of spawned mobs
+- `%bop:mob_cap%`/`%bop:mob_cap/[group]%` - Shows maximum amount of mobs that can spawn is player's world
 
 
 ## [Luckperms](https://luckperms.net/):
