@@ -13,6 +13,16 @@
 - `%server:online%` - number of online players
 - `%server:max_players%` - maximal player count
 
+## Server:
+- `%world:time%` - world's time
+- `%world:time_alt%` - world's time (alternative formatting)
+- `%world:day%` - world's day
+- `%world:player_count%` - world's player count
+- `%world:mob_count%`/`%world:mob_count/[group]%` - Shows amount of spawned mobs
+- `%world:mob_cap%`/`%world:mob_cap/[group]%` - Shows maximum amount of mobs that can spawn is player's world
+- `%world:id%` - world's id
+- `%world:name%` - world's name
+
 ## Player:
 - `%player:name%` - player's name
 - `%player:name_unformatted%` - player's name (without formatting)
@@ -20,6 +30,13 @@
 - `%player:displayname_unformatted%` - player's displayname (without formatting)
 - `%player:ping%` - player's ping
 - `%player:ping_colored%` - colored player's ping
+- `%player:pos_x%` - player's x coordinate
+- `%player:pos_y%` - player's y coordinate
+- `%player:pos_z%` - player's z coordinate
+- `%player:health%` - player's health
+- `%player:max_health%` - player's max health
+- `%player:hunger%` - player's health
+- `%player:saturation%` - player's health
 - `%player:playtime%`/`%player:playtime/[formatting]%` - player's playtime
 - `%player:statistic/[statistic]%` - value of player's statistic
 
