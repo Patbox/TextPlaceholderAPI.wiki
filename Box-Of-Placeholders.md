@@ -14,8 +14,8 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 
 
 ## [Luckperms](https://luckperms.net/):
-- `%luckperms:prefix%` / `%luckperms:prefix/[number]%` - One or more prefixes of player (unparsed!)
-- `%luckperms:suffix%` / `%luckperms:suffix/[number]%` - One or more suffixes of player (unparsed!)
+- `%luckperms:prefix%` / `%luckperms:prefix/[number]%` - One or more prefixes of player
+- `%luckperms:suffix%` / `%luckperms:suffix/[number]%` - One or more suffixes of player
 - `%luckperms:prefix_if_in_group/[group]%` - Returns player's prefix, if they are in selected group (otherwise empty)
 - `%luckperms:suffix_if_in_group/[group]%` - Returns player's suffix, if they are in selected group (otherwise empty)
 - `%luckperms:primary_group%` - Returns player's primary group
