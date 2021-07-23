@@ -30,8 +30,10 @@ You can download it from https://github.com/Patbox/BoxOfPlaceholders/releases
 
 ## [Get Off My Lawn](https://www.curseforge.com/minecraft/mc-mods/get-off-my-lawn)
 - `%goml:claim_owners%`/`%goml:claim_owners/[No owners text]%` - Returns list of claim owners
+- `%goml:claim_owners_uuid%`/`%goml:claim_owners_uuid/[No owners text]%` - Returns list of claim owners (as uuids)
 - `%goml:claim_trusted%`/`%goml:claim_trusted/[No trusted text]%` - Returns list of trusted players
-- `%goml:claim_info%`/`%goml:claim_info/[no claim text]/[player can build]/[player can't build]%` - Returns list of trusted players (variables: `${owners}`, `${trusted}`, `${anchor}`)
+- `%goml:claim_trusted_uuid%`/`%goml:claim_trusted_uuid/[No trusted text]%` - Returns list of trusted players (as uuids)
+- `%goml:claim_info%`/`%goml:claim_info/[no claim text]/[player can build]/[player can't build]%` - Returns list of trusted players (variables: `${owners}`, `${owners_uuid}`, `${trusted}`, `${trusted_uuid}`, `${anchor}`)
 
 ## [Vanish](https://www.curseforge.com/minecraft/mc-mods/vanish)
 - `%vanish:safe_online%` - Returns (safe) number of player's online
