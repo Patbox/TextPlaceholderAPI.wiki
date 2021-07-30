@@ -11,6 +11,8 @@ Placeholders from other mods (they might require addons):
 - [LuckPerms](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Box-Of-Placeholders#luckperms)
 - [Plasmid](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Box-Of-Placeholders#plasmid)
 - [Vanish](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Box-Of-Placeholders#vanish)
+- [Player Pronouns](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Player-Pronouns)
 
 Mods that add placeholders:
 - [Box of Placeholers](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Box-Of-Placeholders)
+- [Player Pronouns](https://github.com/Patbox/FabricPlaceholderAPI/wiki/Player-Pronouns)
